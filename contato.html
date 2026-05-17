@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<head>
+    <title>Águas Claras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+    <a href="index.html"><img class="logo" src="imagens\aguas_claras_logo2.png" alt="Logo da Águas Claras Manutenção de Piscinas"></a>
+    <nav class="navbar">
+        <ul>
+            <li><a href="sobre_nos.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="dicas.html">Dicas de Manutenção</a></li>
+            <li><a href="contato.html">Orçamentos</a></li>
+        </ul>
+    </nav>
+</header>
+<body>
+    <main>
+        <div id="div_contato">
+            <h1>Entre em contato conosco!</h1>
+            <h2>Preencha o formulário para entendermos melhor como atender você</h2>
+            <form id="formulario">
+                <label>Nome:</label>
+                <input type="text" id="nome" minlength="3" required>
+                <br>
+                <br>
+                <label>E-Mail:</label>
+                <input type="email" id="email" minlength="3" required placeholder="exemplo@email.com">
+                <br>
+                <br>
+                <label>Telefone:</label>
+                <input type="tel" id="telefone" required pattern="[0-9]{10}" placeholder="(00)0000-0000">
+                <br>
+                <br>
+                <label>CEP:</label>
+                <input type="text" id="CEP" minlength="8" pattern="[0-9]{8}" required placeholder="Exemplo: 12345000">
+                <p id="statusCEP">Status</p>
+                <br>
+                <label>Rua:</label>
+                <input readonly id="rua">
+                <br>
+                <label>Bairro:</label>
+                <input readonly id="bairro">
+                <br>
+                <br>
+                <label>Agendar data da visita técnica:</label>
+                <input type="date">
+                <br>
+                <br>
+                <label>Área da piscina:</label>
+                <select>
+                    <option value="18m²">18m²</option>
+                    <option value="21m²">21m²</option>
+                    <option value="32m²">32m²</option>
+                    <option value="36m²">36m²</option>
+                    <option value="40m²">40m²</option>
+                </select>
+                <br>
+                <br>
+                Escolha o(s) serviço(s) desejado(s):
+                <br>
+                <label>Limpeza Avulsa</label>
+                <input type="checkbox">
+                <br>
+                <label>Contrato Mensal</label>
+                <input type="checkbox">
+                <br>
+                <label>Tratamento de Choque</label>
+                <input type="checkbox">
+                <br>
+                <label>Manutenção da Casa de Máquinas</label>
+                <input type="checkbox">
+                <br>
+                <br>
+                <label>Problemas adicionais (Opcional):</label>
+                <br>
+                <textarea></textarea>
+                <br>
+                <br>
+                <input id="botao_form" type="submit">
+            </form>
+        </div>
+        <div id="popup_form">
+            <span>&times;</span>
+            <h1>OBRIGADO POR ENTRAR EM CONTATO CONOSCO!</h1>
+            <h2>Nossa visita técnica foi agendada!</h2>
+        </div>
+        <script src="script.js"></script>
+    </main>
+    <footer>
+    <h4>©Águas Claras 2026</h4>
+</footer>
+</body>
